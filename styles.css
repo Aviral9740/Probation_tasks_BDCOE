@@ -1,6 +1,6 @@
 /* Base styles */
 :root {
-    --primary: #202020;
+    --primary: #484747;
     --secondary: #000000;
     --accent: #000000;
     --light: #f8f9fa;
@@ -100,6 +100,7 @@ h1 {
 
 /* Section styling */
 .section {
+    
     margin-bottom: 50px;
 }
 
@@ -210,6 +211,120 @@ h2::after {
     font-size: 0.9rem;
     margin-bottom: 12px;
     display: block;
+}
+/* Footer styles (append to the end of your CSS) */
+.footer {
+    margin-top: 0;
+    color: white;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    padding: 34px 40px;
+    border-radius: 0 0 15px 15px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.footer-left, .footer-right {
+    min-width: 260px;
+    flex: 1 1 300px;
+}
+
+.footer h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.footer-email {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 6px;
+    opacity: 0.95;
+}
+
+.footer-email:hover {
+    text-decoration: underline;
+}
+
+.footer-note {
+    color: rgba(255,255,255,0.85);
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+/* Social icons */
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+    align-items: center;
+}
+
+.social-link {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.social-link svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    fill: currentColor;
+}
+
+.social-link:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.12);
+   
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    color: rgba(255,255,255,0.85);
+    font-size: 0.95rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 780px) {
+    .footer {
+        padding: 28px 20px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-left, .footer-right {
+        text-align: center;
+        flex: unset;
+        min-width: 0;
+    }
+
+    .socials {
+        justify-content: center;
+    }
 }
 
 /* Responsive design */
